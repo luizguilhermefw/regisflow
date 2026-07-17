@@ -14,7 +14,6 @@ import { WhatsappModule } from './modules/whatsapp/whatsapp.module';
       cache: true,
       validationSchema: envValidationSchema,
     }),
-
     WhatsappModule,
     ParserModule,
     GoogleSheetsModule,
